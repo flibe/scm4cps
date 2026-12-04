@@ -12,11 +12,19 @@ The student has two alternative options. **In both cases the exam must be booked
 
 ## Exam dates
 
-The dates of the 2027 sessions will be published here and on the official calendar as soon as they are fixed.
+::: {.callout-important}
+The exams are for students who have attended the course.
+:::
 
-| Date | Time | Classroom |
-|---|---|---|
-| To be announced | | |
+Dates from the [official exam calendar](https://docs.google.com/spreadsheets/d/e/2PACX-1vTHldIt49HDbxIKxQa1byy8OBAl6-wq8SlhdKChdOS-Qyrb6aSVUTN54a6SBeOyWLQKzQ_RxzCSv7I1/pubhtml) of the Master's degree in Cybersecurity (LM-66), academic year 2026/2027. The classrooms are not yet assigned: check the official calendar before each exam. **The exam must be booked on Infostud.**
+
+| Session | Date | Time | Classroom |
+|---|---|---|---|
+| I | Friday 8 January 2027 | 14:00–18:00 | To be announced |
+| II | Friday 5 February 2027 | 14:00–18:00 | To be announced |
+| III | Friday 11 June 2027 | 14:00–18:00 | To be announced |
+| IV | Friday 9 July 2027 | 14:00–18:00 | To be announced |
+| V | Friday 10 September 2027 | 14:00–18:00 | To be announced |
 
 ## Past exams
 
