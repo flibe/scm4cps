@@ -1,6 +1,6 @@
 ---
 title: "Schedule"
-subtitle: "About 24 lessons, two per week. The second semester runs from Monday 22 February to Friday 28 May 2027 ([Faculty calendar 2026/2027](https://i3s.web.uniroma1.it/sites/default/files/allegati/2026-09/Calendario_Facolta_2026-2027-new-corretto_0.pdf)), with no lessons during the Easter break, from Thursday 25 to Tuesday 30 March 2027 ([Sapienza academic calendar](https://www.uniroma1.it/en/pagina/academic-calendar)). The dates of the lessons will be added as soon as the Faculty publishes the timetable. What follows is a plan, and topics keep moving between lessons as the course goes on: what a lesson actually covered is always written in the [lesson diary](lessons.qmd)."
+subtitle: "About 24 lessons, two per week. Lessons take place within the teaching period of the second semester set by the Faculty: from Monday 22 February to Friday 28 May 2027 ([Faculty calendar 2026/2027](https://i3s.web.uniroma1.it/sites/default/files/allegati/2026-09/Calendario_Facolta_2026-2027-new-corretto_0.pdf)), with no lessons during the Easter break, from Thursday 25 to Tuesday 30 March 2027 ([Sapienza academic calendar](https://www.uniroma1.it/en/pagina/academic-calendar)). The dates of the lessons will be added as soon as the Faculty publishes the timetable. What follows is a plan, and topics keep moving between lessons as the course goes on: what a lesson actually covered is always written in the [lesson diary](lessons.qmd)."
 toc: false
 ---
 
