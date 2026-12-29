@@ -31,7 +31,7 @@ At the end of the course the student is able to model an attack and its physical
 
 ## Logistics
 
-**Lessons.** The timetable of this edition is not yet published. In the previous edition the lessons were on Thursday, 17:00–19:00, and Friday, 12:00–15:00, in classroom T1, Building E, Viale Regina Elena 295.
+**Lessons.** The second semester runs from Monday 22 February to Friday 28 May 2027 ([Faculty calendar 2026/2027](https://i3s.web.uniroma1.it/sites/default/files/allegati/2026-09/Calendario_Facolta_2026-2027-new-corretto_0.pdf)); teaching is suspended for the Easter break, from Thursday 25 to Tuesday 30 March 2027 ([Sapienza academic calendar](https://www.uniroma1.it/en/pagina/academic-calendar)). The timetable of this edition is not yet published. In the previous edition the lessons were on Thursday, 17:00–19:00, and Friday, 12:00–15:00, in classroom T1, Building E, Viale Regina Elena 295.
 
 | Day | Time | Classroom |
 |---|---|---|
